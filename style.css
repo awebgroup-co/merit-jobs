@@ -1,0 +1,59 @@
+ /* Google Fonts*/
+ @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+ 
+ /* General Styles */
+ body {
+      
+   font-family: lexend;
+ }
+
+ #mainlogo{
+    width: 250px;
+ }
+
+ img{
+   width: 200px;
+ }
+    
+
+footer {
+   text-align: center;
+   padding: 20px;
+   background-color: #f8f9fa; 
+}
+
+.spinner-grow  {
+   
+   background-color: rgb(45, 212, 212);
+   width: 1rem;
+   height: 1rem;
+}
+
+
+.find-btn{
+   background-color:  rgb(39, 198, 198);
+   color: rgb(244, 246, 249);
+   font-weight: bold;
+   border-radius: 15px;
+   border: none;
+   padding: 5px 10px;
+
+}
+
+.find-btn:hover {
+   background-color: rgb(36, 155, 155);
+}
+
+.active {
+   border-bottom: 3px solid rgb(39, 198, 198);
+
+}
+
+.nav-item:hover {
+   background-color: hsla(240, 8%, 68%, 0.217);
+
+}
+
+.selector:hover{
+   background-color: rgb(131, 228, 228);
+}
